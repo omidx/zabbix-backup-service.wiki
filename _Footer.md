@@ -1,0 +1,1 @@
+Zabbix Backup Service 2.1 · [README](https://github.com/omidx/zabbix-backup-service/blob/main/README.md) · [Security policy](https://github.com/omidx/zabbix-backup-service/blob/main/SECURITY.md) · Developed by [Omid Samir](https://www.OmidX.com)
